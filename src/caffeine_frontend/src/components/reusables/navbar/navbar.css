@@ -1,0 +1,37 @@
+.navbar{
+    @apply z-30 absolute top-5 w-[90vw]  flex items-center justify-between
+}
+.navbar-logo{
+    @apply w-[14vw] cursor-pointer
+}
+.navbar-linkcont{
+    @apply py-3 w-[65%] flex items-center justify-evenly  text-white-normal bg-gray-bg30 rounded-3xl
+}
+.nav-link{
+    @apply text-xl cursor-pointer font-semibold font-inter
+}
+.nav-link:hover{
+    @apply font-bold text-[1.27rem];
+
+}
+.nav-btn-cont{
+    @apply flex items-center gap-10 relative
+}
+.nav-btn{
+    @apply text-lg text-blue-royal bg-white-normal py-2 px-5 rounded-full font-semibold
+}
+.nav-btn-img{
+    @apply cursor-pointer w-[50px] h-[50px] rounded-full border-[1px] border-white-normal bg-white-normal
+}
+.nav-profile-menu-cont{
+    @apply z-50 flex flex-col items-center font-poppins absolute bg-white-normal top-16 left-4 rounded-md border-[1px] border-blue-royal border-b-0
+}
+.nav-profile-menu-item{
+    @apply flex text-black-normal font-semibold py-4 px-4 cursor-pointer border-b-[1px] border-blue-royal w-full hover:text-blue-royal
+}
+.nav-profile-menu-item p{
+    @apply text-red-600
+}
+.nav-unread{
+    @apply bg-red-600 text-white-normal text-sm font-semibold rounded-full px-2 -top-2 -right-2 absolute text-center
+}

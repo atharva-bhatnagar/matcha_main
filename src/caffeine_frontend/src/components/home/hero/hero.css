@@ -1,0 +1,51 @@
+.h-hero-sec{
+    @apply  flex flex-col items-center w-screen min-h-screen justify-start pt-60
+}
+.h-hero-infocont{
+    @apply w-[90%] flex flex-col items-start text-white-normal
+}
+.h-hero-title{
+    @apply text-7xl mb-20 w-[70%] font-poppins
+}
+.h-hero-subtitle{
+    @apply text-2xl mb-16 w-[50%] font-medium font-poppins
+}
+
+/* search  */
+.h-hero-search-cont{
+    @apply flex bg-white-normal mb-8 w-[35%] rounded-2xl items-center px-3
+}
+.h-hero-search-icon{
+    @apply text-blue-royal opacity-30 text-4xl
+}
+.h-hero-search-inp{
+    @apply border-none text-xl text-black-normal py-3 px-4 
+}
+.h-hero-search-inp:focus{
+    @apply outline-none
+}
+
+/* btn cont  */
+
+.h-hero-btn-cont{
+    @apply flex items-center w-[40%] font-inter mb-12
+}
+.h-hero-btn1{
+    @apply text-xl bg-white-bggg rounded-2xl py-3 w-[40%] font-medium mr-8
+}
+.h-hero-btn2{
+    @apply text-xl bg-white-normal text-blue-royal rounded-2xl py-3 w-[40%] font-medium
+}
+
+.h-hero-builtby-cont{
+    @apply flex items-center gap-6
+}
+.h-hero-bb-text{
+    @apply text-3xl font-inter font-medium
+}
+.h-hero-qll{
+    @apply h-20
+}
+.h-hero-icp{
+    @apply h-12
+}

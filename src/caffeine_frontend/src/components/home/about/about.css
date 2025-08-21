@@ -1,0 +1,15 @@
+.h-about-sec{
+    @apply flex items-center justify-between py-16 h-[80vh] w-[75%] 
+}
+.h-about-info{
+    @apply max-w-[600px] py-10 px-8 flex flex-col bg-gradient-to-br from-transparent to-white-bggg border-2 rounded-3xl border-white-bgg text-white-normal shadow-[255_255_255_0.5px_rgba(255,255,255,0.8)]
+}
+.h-about-img{
+    @apply h-[60vh]
+}
+.h-about-title{
+    @apply text-7xl mb-4
+}
+.h-about-text{
+    @apply text-xl mb-8 font-light
+}

@@ -1,0 +1,21 @@
+.connect-modal{
+    @apply w-[25vw] relative flex flex-col items-center rounded-lg bg-blue-royal  border-[1px] border-white-normal
+}
+.connect-modal-cross{
+    @apply absolute text-white-normal text-3xl top-4 right-4 cursor-pointer
+}
+.connect-modal-title{
+    @apply text-3xl font-semibold w-full mb-10 py-3 text-white-normal text-center
+}
+.connect-options{
+    @apply w-[80%] flex flex-col items-center
+}
+.connect-option{
+    @apply w-full mb-4 border-[1px] cursor-pointer border-white-normal flex items-center justify-center py-2 rounded-full
+}
+.connect-option-img{
+    @apply w-[40px] h-[40px] rounded-full bg-white-normal p-1 mr-2
+}
+.connect-option-text{
+    @apply text-white-normal
+}

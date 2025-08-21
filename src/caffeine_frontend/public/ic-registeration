@@ -1,0 +1,12 @@
+curl -sL -X POST \
+    -H 'Content-Type: application/json' \
+    https://icp0.io/registrations \
+    --data @- <<EOF
+    {
+      "name": "matchatalent.io"
+    }
+EOF
+{"id":"1a1155f6b210be3fe1754b3b665b0ac7ae59cbf2324f336d73aa0391e822a47f"}
+
+curl -sL -X GET \
+    https://icp0.io/registrations/1a1155f6b210be3fe1754b3b665b0ac7ae59cbf2324f336d73aa0391e822a47f

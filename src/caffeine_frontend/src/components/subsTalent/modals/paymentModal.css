@@ -1,0 +1,47 @@
+.tpc-main{
+    @apply font-inter border-[1px]   border-blue-royal flex flex-col items-center font-inter bg-white-normal rounded-2xl text-black-normal py-6 px-8 w-[40vw] relative
+}
+.tpcm-title{
+    @apply text-3xl font-semibold mb-4 px-2 
+}
+.tpcm-cross{
+    @apply absolute top-6 right-6 text-3xl font-bold cursor-pointer
+}
+
+/* icp  */
+.tpcm-icp{
+    @apply w-[80%] flex flex-col
+}
+.tpcm-icp-title{
+    @apply text-2xl mb-6 mt-10 font-medium
+}
+.tpcm-icp-usd{
+    @apply text-xl mb-3
+}
+.tpcm-icp-price{
+    @apply text-lg mb-3
+
+}
+.tpcm-pay-btn{
+    @apply text-white-normal font-semibold text-lg py-2 px-5 bg-blue-royal rounded-lg mt-4
+}
+
+.tpcm-inpcont{
+    @apply relative mt-10
+}
+.tpcm-inplabel{
+    @apply absolute -top-3 bg-white-normal z-20 pr-3 left-3 pl-1 font-semibold
+
+}
+.tpcm-inp{
+    @apply mb-8 border-[1px] bg-white-normal focus:outline-none border-black-normal rounded-lg w-full py-3 px-4
+}
+.tpcm-inpcont2{
+    @apply relative w-[45%]
+}
+.tpcm-inpcont-row{
+    @apply flex items-center justify-between mt-4
+}
+.tpcm-inpcont3{
+    @apply relative w-[25%]
+}

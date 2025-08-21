@@ -1,0 +1,72 @@
+.footer-sec{
+    @apply z-20 font-inter relative  w-screen flex justify-center gap-32 items-center bg-white-normal mt-10 rounded-t-3xl py-10 text-black-normal px-6
+}
+.fs-right{
+    @apply flex flex-col items-start w-[50%]
+}
+.fs-logocont{
+    @apply flex flex-col w-[80%] justify-start items-start mb-10
+}
+.footer-img{
+    @apply w-[300px] cursor-pointer
+}
+.fs-tagline{
+    @apply w-[40vw]
+}
+
+.fs-builtcont{
+    @apply flex justify-start w-[100%] items-center flex-wrap
+}
+.fs-builttext{
+    @apply  font-semibold pl-3
+}
+.fs-qll{
+    @apply w-[200px] mr-10 cursor-pointer
+}
+.fs-icp{
+    @apply w-[300px] cursor-pointer
+}
+
+.fs-left{
+    @apply flex flex-col items-start
+}
+.fsl-title{
+    @apply text-xl font-bold mb-6
+}
+.fsl-text{
+    @apply cursor-pointer mb-4 font-semibold hover:text-blue-royal
+}
+.fsl-iconcont{
+    @apply flex flex-wrap items-center
+}
+.fsl-icon{
+    @apply text-2xl mr-3 cursor-pointer
+}
+.fsl-icon:hover{
+    @apply text-blue-royal
+}
+
+@media only screen and (max-width: 1200px) and (min-width:1000px){
+    .footer-sec{
+        /* @apply justify-start  */
+    }
+    .fs-right{
+        @apply w-auto
+    }
+}
+@media only screen and (max-width: 700px) and (min-width:300px){
+    .footer-sec{
+        @apply flex-col gap-8 items-start
+    }
+    .fs-right{
+        @apply w-full
+    }
+    .fs-tagline{
+        @apply w-full
+    }
+}
+@media only screen and (max-width: 500px) and (min-width:300px){
+    .fs-left{
+        @apply ml-3
+    }
+}

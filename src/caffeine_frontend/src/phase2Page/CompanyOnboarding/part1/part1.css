@@ -1,0 +1,118 @@
+.company-onboard-page-p1{
+    @apply font-poppins flex flex-col min-h-screen items-center justify-start bg-gray-100
+}
+.cop-p1-logo{
+    @apply w-[250px] mb-10
+}
+.cop-p1-mainCont{
+    @apply bg-white-normal w-[28vw] py-7 flex flex-col items-center rounded-2xl;
+    box-shadow: 0 0 10px 1px gray;
+}
+.cop-p1-mc-iconCont{
+    @apply flex items-center justify-center w-[65px] h-[65px] rounded-full  bg-blue-royal mb-3
+}
+.cop-p1-mc-icon{
+    @apply text-white-normal text-4xl font-semibold 
+}
+.cop-p1-mc-title{
+    @apply text-3xl font-semibold mb-3
+}
+.cop-p1-mc-text{
+    @apply opacity-70 font-medium mb-2
+}
+.cop-p1-mc-levelCont{
+    @apply text-blue-royal flex items-center
+}
+.cop-p1-mc-levelIcon{
+    @apply text-lg mr-1
+}
+.cop-p1-mc-levelCont p{
+    @apply text-[0.92rem] font-semibold
+}
+.cop-p1-mc-questionCont{
+    @apply w-[85%] flex items-center justify-between mt-8 mb-1
+}
+.cop-p1-mc-questionNo{
+    @apply opacity-80 font-semibold
+}
+.cop-p1-mc-percent{
+    @apply font-semibold text-blue-royal
+}
+.cop-p1-mc-progressBar{
+    @apply w-[85%] rounded-full bg-gray-200 h-3 mb-12 flex justify-start
+}
+.cop-p1-mc-progress{
+    @apply  rounded-full bg-blue-royal overflow-y-hidden h-full text-blue-royal
+}
+.cop-p1-mc-circleCont{
+    @apply flex gap-2 
+}
+.cop-p1-mc-circle{
+    @apply w-[10px] h-[10px] rounded-full bg-gray-300
+}
+
+/* form cont  */
+
+.cop-p1-formCont{
+    @apply flex flex-col items-start w-[85%]
+}
+.cop-p1-fc-header{
+    @apply flex items-center mb-4
+}
+.cop-p1-fch-iconCont{
+    @apply w-[40px] h-[40px] bg-blue-100 rounded-full flex items-center justify-center mr-4
+}
+.cop-p1-fch-icon{
+    @apply text-2xl text-blue-royal
+}
+.cop-p1-fch-iconCont2{
+    @apply w-[40px] h-[40px] bg-green-100 rounded-full flex items-center justify-center mr-4
+}
+.cop-p1-fch-icon2{
+    @apply text-2xl text-green-700
+}
+.cop-p1-fch-title{
+    @apply font-semibold text-[1.16rem]
+}
+.cop-p1-fc-inpCont{
+    @apply w-full flex mb-6
+}
+.cop-p1-fc-inp{
+    @apply outline-blue-royal w-full py-3 px-3  rounded-xl border-[1px] border-gray-300
+}
+.cop-p1-fc-btnCont{
+    @apply w-full flex  justify-between mb-7
+}
+.cop-p1-fc-nextBtn{
+    @apply flex bg-blue-royal items-center justify-center text-white-normal w-full py-3 rounded-xl cursor-pointer
+}
+.cop-p1-fc-nextBtn2{
+    @apply flex bg-blue-royal items-center justify-center text-white-normal w-[70%] py-3 rounded-xl cursor-pointer
+}
+.cop-p1-fc-nextBtn-text{
+    @apply  font-semibold mr-3
+}
+.cop-p1-fc-prevBtn{
+    @apply text-black-normal bg-white-normal py-3 w-[25%] border-[1px] border-black-normal rounded-xl font-medium
+}
+.cop-p1-fc-nextIcon{
+    @apply text-xl
+}
+
+/* skills  */
+
+.cop-p1-fc-skillCont{
+    @apply flex flex-col items-start w-full
+}
+.cop-p1-fc-skills{
+    @apply flex flex-wrap gap-4 mb-6
+}
+.cop-p1-fc-skillTag{
+    @apply flex py-1 px-3 bg-blue-100 rounded-full items-center
+}
+.cop-p1-fc-skillText{
+    @apply text-sm font-medium text-blue-royal mr-1
+}
+.cop-p1-fc-skillCross{
+    @apply text-blue-royal cursor-pointer text-lg
+}   

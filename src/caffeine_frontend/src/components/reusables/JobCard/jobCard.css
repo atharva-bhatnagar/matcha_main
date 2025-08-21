@@ -1,0 +1,137 @@
+.jobcard{
+    @apply shadow-md shadow-black-bg z-20 w-[100%] rounded-2xl bg-white-normal text-black-normal flex pt-7 pb-3 px-8 items-start justify-between
+}
+.jobcard:hover{
+    @apply  shadow-black-bg shadow-lg scale-[1.001];
+    transition: 0.2s;
+}
+/* right  */
+.jc-left{
+    @apply flex flex-col items-start 
+}
+.jcl-infocont{
+    @apply flex items-start mb-6
+}
+.jcl-ic-logo{
+    @apply w-[120px] h-[120px] rounded-full mr-5 border-[1px] border-black-normal
+}
+.jcl-ic-info{
+    @apply flex flex-col gap-2
+}
+.jcl-ic-title{
+    @apply text-xl font-medium mb-1 cursor-pointer
+}
+.jcl-ic-company{
+    @apply text-blue-royal font-semibold mr-5
+}
+.jcl-ic-row{
+    @apply flex items-center flex-wrap
+}
+.jcl-ic-rowItem{
+    @apply flex items-center mb-4
+}
+.jcl-ic-icon{
+    @apply mr-1 text-sm
+}
+.jcl-ic-text{
+    @apply mr-3 text-sm font-light
+}
+
+.jcl-tagcont{
+    @apply mt-8 flex flex-wrap gap-5
+}
+.jcl-tc-tag{
+    @apply text-xs text-black-normal py-1 px-2 bg-gray-300
+}
+
+/* left  */
+.jc-right{
+    @apply  flex flex-col items-start 
+}
+.jcr-row{
+    @apply flex pb-2
+}
+.jcr-icon{
+    @apply text-sm mr-2 
+}
+.jcr-text{
+    @apply text-sm font-light
+}
+.jcr-row-edit{
+    @apply flex pb-2 py-1 px-2 bg-gray-300 items-center cursor-pointer rounded-xl mt-3 mb-2 hover:scale-[1.02]
+}
+
+.jcr-edit{
+    @apply text-sm font-medium  cursor-pointer
+}
+
+.jcr-status1{
+    @apply text-white-normal font-medium py-1 px-2 bg-green-600 text-sm rounded-full mb-4
+}
+.jcr-status2{
+    @apply text-white-normal font-medium py-1 px-2 bg-red-600 text-sm rounded-full mb-4
+}
+
+.jcr-apply-btn{
+    @apply text-white-normal bg-blue-royal py-1 px-3 font-semibold mt-3 font-inter rounded-md
+}
+
+@media only screen and (max-width: 800px) and (min-width:650px){
+    .jobcard{
+        @apply flex-col items-center px-3 relative
+    }
+    .jc-right{
+        @apply flex-row items-start gap-4 w-[90%]
+    }
+    .jcr-status1{
+        @apply mb-0 absolute top-8 right-8
+    }
+    .jcr-status2{
+        @apply mb-0 absolute top-8 right-8
+    }
+    .jcr-apply-btn{
+        @apply mt-0
+    }
+    .jcr-row{
+        @apply pb-0 hidden
+    }
+    .jcl-tagcont{
+        @apply mt-2 mb-2
+    }
+    .jc-left{
+        @apply w-[90%]
+    }
+}
+
+@media only screen and (max-width: 650px) and (min-width:300px){
+    .jobcard{
+        @apply flex-col items-center px-3 relative w-[300px]
+    }
+    .jc-right{
+        @apply flex-row items-start gap-4 w-[90%]
+    }
+    .jcr-status1{
+        @apply mb-0 absolute top-8 right-8
+    }
+    .jcr-status2{
+        @apply mb-0 absolute top-8 right-8
+    }
+    .jcr-apply-btn{
+        @apply mt-0
+    }
+    .jcr-row{
+        @apply pb-0 hidden
+    }
+    .jcl-tagcont{
+        @apply mt-2 mb-2
+    }
+    .jc-left{
+        @apply w-[90%]
+    }
+    .jcl-infocont{
+        @apply flex-col
+    }
+    .jcl-ic-logo{
+        @apply mb-6
+    }
+}

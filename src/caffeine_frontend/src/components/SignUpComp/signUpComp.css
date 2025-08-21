@@ -1,0 +1,33 @@
+.signupcomp-main{
+    @apply z-10 flex flex-col items-center w-screen min-h-screen justify-start pt-40 text-white-normal
+}
+.sup-form-cont{
+    @apply font-inter bg-white-normal py-12 flex flex-col items-start px-[3%] text-black-normal w-[45vw] mt-10 rounded-lg
+}
+.sup-fc-title{
+    @apply w-full text-blue-royal mb-6 text-3xl font-semibold
+}
+.sup-fc-text{
+    @apply w-full mb-12
+}
+.sup-fc-inp{
+    @apply mb-8 border-[1px] focus:outline-none border-black-normal rounded-lg w-[80%] py-3 px-4
+}
+.sup-fc-checkcont{
+    @apply flex w-full items-start
+}
+.sup-fc-checkbox{
+    @apply w-[25px] h-[25px] mr-4 mb-4
+}
+.sup-fc-checktext{
+    @apply  font-medium
+}
+.sup-fc-checktext em{
+    @apply text-blue-royal
+}
+.sup-fc-btncont{
+    @apply flex w-[80%] justify-end my-10
+}
+.sup-fc-btn{
+    @apply text-white-normal font-semibold py-2 px-8 text-xl bg-blue-royal rounded-full
+}

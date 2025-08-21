@@ -1,0 +1,41 @@
+.companies-main{
+    @apply z-10 flex flex-col items-center w-screen min-h-screen justify-start pt-40 text-white-normal
+
+}
+.cpsm-search-sec{
+    @apply w-screen bg-gray-bg20 pt-16 pb-10 flex flex-col items-center mb-28
+}
+/* search  */
+
+.cpsm-ss-search-cont{
+    @apply flex bg-white-normal mb-8 w-[35%] rounded-2xl items-center px-3
+}
+.cpsm-ss-search-icon{
+    @apply text-blue-royal opacity-30 text-4xl 
+}
+.cpsm-ss-search-inp{
+    @apply border-none text-xl text-black-normal py-3 px-4 focus:outline-none
+}
+
+
+/* listing  */
+
+.cpsm-listing-sec{
+    @apply flex flex-col items-start w-[90%]
+}
+.cpsm-ls-title{
+    @apply text-4xl font-inter font-medium mb-4
+}
+.cpsm-ls-text{
+    @apply font-inter mb-3 font-light
+}
+.cpsm-ls-line{
+    @apply h-[1px] bg-white-normal mb-16 overflow-hidden w-full
+}
+.cpsm-ls-list{
+    @apply w-full flex flex-col gap-10 mb-20 items-start
+}
+
+.cpsm-ls-empty{
+    @apply text-xl
+}

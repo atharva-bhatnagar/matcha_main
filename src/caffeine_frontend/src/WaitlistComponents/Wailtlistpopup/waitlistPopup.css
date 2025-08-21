@@ -1,0 +1,15 @@
+.wlp{
+    @apply bg-white-normal border-[2px] border-black-normal relative py-10 px-4 rounded-xl flex flex-col items-center min-w-[300px]
+}
+.wlp-cross{
+    @apply absolute text-xl cursor-pointer top-3 right-4
+}
+.wlp-title{
+    @apply text-lg font-semibold mb-4
+}
+.wlp-text{
+    @apply text-sm mb-3
+}
+.wlp-text em{
+    @apply text-blue-royal
+}

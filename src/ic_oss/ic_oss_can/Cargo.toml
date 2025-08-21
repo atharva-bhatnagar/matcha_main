@@ -1,0 +1,16 @@
+[package]
+name = "ic-oss-can"
+description = "A Rust library for implementing large file storage in ICP canisters"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/ldclabs/ic-oss/tree/main/src/ic_oss_can"
+
+[dependencies]
+candid = "0.10"
+serde = "1.0"
+serde_bytes = "0.11"
+ciborium = "0.2"
+ic-cdk = "0.18"
+ic-stable-structures = "0.6"
+ic-oss-types = { path = "../ic_oss_types", version = "0.1.0" }

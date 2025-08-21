@@ -1,0 +1,44 @@
+.talents-main{
+    @apply z-10 flex flex-col items-center w-screen min-h-[150vh] justify-start pt-40 text-white-normal
+
+}
+.tlsm-search-sec{
+    @apply w-screen bg-gray-bg20 pt-16 pb-10 flex flex-col items-center mb-16
+}
+/* search  */
+
+.tlsm-ss-search-cont{
+    @apply flex bg-white-normal mb-8 w-[35%] rounded-2xl items-center px-3
+}
+.tlsm-ss-search-icon{
+    @apply text-blue-royal opacity-30 text-4xl 
+}
+.tlsm-ss-search-inp{
+    @apply border-none text-xl text-black-normal py-3 px-4 focus:outline-none
+}
+
+
+/* listing  */
+
+.tlsm-listing-sec{
+    @apply flex flex-col items-start w-[90%]
+}
+.tlsm-ls-title{
+    @apply text-4xl font-inter font-medium mb-4
+}
+.tlsm-ls-text1{
+    @apply font-inter mb-8 font-light text-sm w-[60%]
+}
+.tlsm-ls-text2{
+    @apply font-inter mb-3 font-light
+}
+.tlsm-ls-line{
+    @apply h-[1px] bg-white-normal mb-16 overflow-hidden w-full
+}
+.tlsm-ls-list{
+    @apply w-full flex flex-col gap-10 mb-20 items-start
+}
+
+.tlsm-ls-empty{
+    @apply text-xl 
+}

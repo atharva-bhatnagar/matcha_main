@@ -1,0 +1,79 @@
+.message-talent-main{
+    @apply font-inter z-10 flex flex-col items-center w-screen min-h-screen justify-start pt-40 text-white-normal
+}
+.mtm-cont{
+    @apply font-inter min-h-[75vh] bg-white-normal py-12 flex flex-col items-start px-[3%] text-black-normal w-[75vw] mt-10 rounded-lg
+}
+.mtm-title{
+    @apply w-full mb-6 text-3xl font-semibold
+}
+.mtm-hr{
+    @apply bg-black-normal w-full mb-10 overflow-y-hidden h-[1px]
+}
+.mtm-body{
+    @apply w-full  flex  items-start min-h-[55vh]
+}
+/* chat cont  */
+
+.mtm-chatCont{
+    @apply flex flex-col items-center w-[20vw]  max-h-full mr-20 
+}
+.mtm-emptyChat{
+    @apply text-center
+}
+.mtm-chatCard{
+    @apply relative w-full flex cursor-pointer py-2 px-2 rounded-xl bg-white-normal border-[1px] items-center justify-start mb-2 border-gray-200
+}
+.mtm-chatLogo{
+    @apply w-[40px] h-[40px] rounded-full border-[1px] mr-2
+}
+.mtm-chatTitle{
+    @apply font-semibold
+}
+.mtm-unreadCount{
+    @apply text-white-normal bg-red-600 rounded-full px-2 py-1 text-sm absolute right-3
+}
+
+/* message header */
+.mtm-messageCont{
+    @apply w-[32vw] rounded-t-xl rounded-b-3xl bg-gray-100 flex flex-col items-center border-[1px] border-gray-500
+}
+.mtm-mc-header{
+    @apply w-full rounded-xl flex items-center justify-start py-2 px-4 border-b-[1px] border-b-gray-500 bg-white-normal
+}
+.mtm-mc-headerImg{
+    @apply w-[40px] h-[40px] border-[1px] mr-3 rounded-full
+}
+.mtm-mc-headerText{
+    @apply font-medium
+}
+
+/* message list  */
+.mtm-mc-messageList{
+    @apply flex flex-col pt-4 pb-2 h-[50vh] w-full px-4 overflow-y-auto items-center 
+}
+.mtm-mc-ml-left{
+    @apply w-full flex justify-start mb-2 items-center
+}
+.mtm-mc-ml-right{
+    @apply w-full flex justify-end mb-2 items-center
+}
+.mtm-mc-ml-message-l{
+    @apply  py-2 px-3 rounded-full text-white-normal bg-blue-royal max-w-[60%] min-w-[40%]
+}
+.mtm-mc-ml-message-r{
+    @apply  py-2 px-3 rounded-full text-white-normal bg-black-normal max-w-[60%] min-w-[40%]
+}
+.mtm-mc-ml-left-img{
+    @apply w-[30px] h-[30px] rounded-full border-[1px] mr-1
+}
+/* type cont  */
+.mtm-mc-typeCont{
+    @apply w-full border-t-[1px] border-t-gray-500 flex rounded-3xl
+}
+.mtm-mc-typeInp{
+    @apply w-[80%] py-3 px-5 text-lg focus:outline-none rounded-3xl
+}
+.mtm-mc-typeBtn{
+    @apply w-[20%] bg-blue-royal text-lg font-semibold items-center justify-center flex text-white-normal rounded-3xl cursor-pointer
+}

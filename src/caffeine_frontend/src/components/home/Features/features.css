@@ -1,0 +1,33 @@
+.h-feature-sec{
+    @apply flex flex-col items-center w-screen py-10 bg-blue-bgDark relative
+}
+.h-feat-title{
+    @apply text-white-bg text-5xl text-center mb-10
+}
+.h-feat-card-cont{
+    @apply w-[60vw] flex h-[600px]
+}
+.h-feat-card-subcont{
+    @apply flex flex-col  h-full w-[45%]
+}
+.feat-card1{
+    @apply h-[48%] w-full mb-10 z-10
+}
+.feat-card2{
+    @apply  h-[48%] w-full z-10
+}
+.feat-bigcard{
+    @apply  h-full w-[45%] ml-10 z-10
+}
+
+/* gradients  */
+
+.feature-blue-grad{
+    @apply w-[50vw] h-[50vh] bottom-0 -left-10 bg-gradient-radial from-blue-bgLight to-transparent rounded-full absolute blur-3xl opacity-65
+}
+.feature-cyan-grad{
+    @apply w-[30vw] h-[50vh] top-0 -right-10 bg-gradient-radial from-cyan-grad to-transparent rounded-full absolute blur-3xl opacity-45
+}
+.feature-purple-grad{
+    @apply w-[50vw] h-[50vh] top-0 left-[10vw] bg-gradient-radial from-purple-mid to-transparent rounded-full absolute blur-3xl opacity-65
+}

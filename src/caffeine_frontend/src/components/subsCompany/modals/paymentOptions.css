@@ -1,0 +1,31 @@
+.cpo-main{
+    @apply font-inter border-[1px]   border-blue-royal flex flex-col items-center font-inter bg-white-normal rounded-2xl text-black-normal py-6 px-8 w-[40vw] relative
+}
+.cpom-title{
+    @apply text-3xl font-semibold mb-4 px-2 
+}
+.cpom-cross{
+    @apply absolute top-6 right-6 text-3xl font-bold cursor-pointer
+}
+
+.cpom-optcont{
+    @apply flex flex-col items-start w-[80%] my-6
+}
+.cpom-option{
+    @apply mb-4 w-full border-[1px]  rounded-lg py-3 px-5 flex items-center
+}
+.cpom-radio{
+    @apply mr-3 scale-150 cursor-pointer
+}
+.cpom-opttext{
+    @apply text-lg
+}
+.cpom-btncont{
+    @apply flex w-[80%]
+}
+.cpom-btn{
+    @apply text-white-normal font-semibold text-lg py-2 px-5 bg-blue-royal rounded-lg
+}
+.cpom-icon{
+    @apply text-xl mr-2
+}

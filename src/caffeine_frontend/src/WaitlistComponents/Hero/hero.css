@@ -1,0 +1,163 @@
+.w-hero-main{
+    @apply font-poppins flex flex-col items-center overflow-clip  min-h-screen  pt-10  w-screen text-white-normal relative 
+}
+/* .wh-bg-cont{
+    @apply absolute  -right-[30%] h-[100vh] -top-[7%] 
+}
+.wh-bg-circle{
+    @apply  opacity-30  h-[140vh] 
+} */
+.wh-ain-logo{
+    @apply w-[400px] mb-10
+}
+.wh-infocont{
+    @apply flex flex-col items-center w-[80%] z-10
+}
+.wh-ic-title{
+    @apply text-5xl font-semibold mb-14 text-center
+}
+.wh-ic-subtitle{
+    @apply text-2xl mb-20 text-center max-w-[1100px]
+}
+.wh-ic-inp-cont{
+    @apply flex w-[80%] border-[1px] border-white-normal rounded-2xl
+}
+.wh-ic-inp{
+    @apply bg-transparent text-xl px-10 py-3 w-[50%] focus:outline-none placeholder:text-white-normal
+}
+.wh-ic-btn{
+    @apply w-[500px] py-2 text-2xl bg-gradient-to-r from-white-bggg to-gray-bg20 rounded-2xl border-[1px] border-white-bgg mb-8
+}
+.wh-ic-text{
+    @apply  font-semibold  mb-6 py-2 px-5 rounded-full text-white-normal  text-xl flex items-center
+}
+.wh-builtby-cont{
+    @apply flex gap-4 items-center mb-8
+}
+.wh-bbc-text{
+    @apply text-3xl font-medium flex items-center
+}
+.wh-bbc-img{
+    @apply w-[300px] cursor-pointer
+}
+.wh-ic-featcont{
+    @apply flex mt-6 mb-12 items-start gap-14 flex-wrap justify-center
+}
+.wh-ic-feat{
+    @apply flex items-center text-xl font-semibold
+}
+
+@media only screen and (max-width: 1200px) and (min-width:800px){
+    .wh-ain-logo{
+        @apply min-h-0
+    }
+    .wh-infocont{
+        @apply w-[80%]
+    }
+    .wh-ic-title{
+    }
+    .wh-ic-subtitle{
+    }
+    .wh-ic-inp-cont{
+    }
+    .wh-ic-inp{
+    }
+    .wh-ic-btn{
+    }
+    .wh-builtby-cont{
+        @apply flex-wrap
+    }
+    .wh-bbc-text{
+    }
+    .wh-bbc-img{
+    }
+  }
+
+  @media only screen and (max-width: 800px) and (min-width:550px) {
+    .w-hero-main{
+        @apply min-h-0
+    }
+    .wh-ain-logo{
+    }
+    .wh-infocont{
+        @apply w-[90%]
+    }
+    .wh-ic-title{
+        @apply text-3xl
+    }
+    .wh-ic-subtitle{
+        @apply text-lg
+    }
+    .wh-ic-inp-cont{
+        @apply w-full
+    }
+    .wh-ic-inp{
+    }
+    .wh-ic-btn{
+    }
+    .wh-builtby-cont{
+        @apply flex-wrap mb-10
+    }
+    .wh-bbc-text{
+    }
+    .wh-bbc-img{
+    }
+    .wh-ic-featcont{
+        @apply flex-col items-start gap-5
+    }
+  }
+
+  @media only screen and (max-width: 550px)  {
+    .w-hero-main{
+        @apply pt-0 min-h-0
+
+    }
+    .wh-ain-logo{
+        @apply mb-2 w-[300px]
+    }
+    .wh-infocont{
+        @apply w-[90%]
+    }
+    .wh-ic-title{
+        @apply text-2xl mb-10
+    }
+    .wh-ic-subtitle{
+        @apply text-[1rem] mb-8 hidden
+    }
+    .wh-ic-inp-cont{
+        @apply w-full flex-col gap-10 border-none
+    }
+    .wh-ic-text{
+        @apply text-lg
+    }
+    .wh-ic-inp{
+        @apply w-full border-[1px] border-white-normal rounded-2xl
+    }
+    .wh-ic-btn{
+        @apply w-full border-[1px] border-white-normal rounded-2xl py-2 text-lg mb-8
+    }
+    .wh-builtby-cont{
+        @apply flex-wrap mb-10
+    }
+    .wh-bbc-text{
+        @apply text-xl
+    }
+    .wh-bbc-img{
+        @apply w-[200px]
+    }
+    .wh-builtby-cont{
+        @apply mb-6
+    }
+    .wh-ic-featcont{
+        @apply flex-col items-start mt-0 gap-3 mb-6
+    }
+    .wh-ic-feat{
+        @apply text-[1rem]
+    }
+  }
+
+  @media only screen and (max-width: 1100px){
+    .wh-bg-circle{
+        @apply hidden
+    }
+  } 

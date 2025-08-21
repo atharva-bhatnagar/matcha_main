@@ -1,0 +1,81 @@
+.talentcard{
+    @apply shadow-md shadow-black-bg z-20 w-[80%] rounded-2xl bg-white-normal text-black-normal flex pt-7 pb-3 px-8 items-start justify-between
+}
+.talentcard:hover{
+    @apply  shadow-black-bg shadow-lg scale-[1.001];
+    transition: 0.2s;
+}
+/* right  */
+.tln-c-left{
+    @apply flex flex-col items-start
+}
+.tln-cl-infocont{
+    @apply flex items-start mb-6
+}
+.tln-cl-ic-logo{
+    @apply w-[120px] h-[120px] rounded-full mr-5 border-[1px] border-black-normal
+}
+.tln-cl-ic-info{
+    @apply flex flex-col gap-2
+}
+.tln-cl-ic-title{
+    @apply text-2xl font-medium  cursor-pointer 
+}
+.tln-cl-ic-desc{
+    @apply  font-semibold mr-5 text-sm text-blue-royal
+}
+.tln-cl-ic-row{
+    @apply flex items-center flex-wrap
+}
+.tln-cl-ic-rowItem{
+    @apply flex items-center
+}
+.tln-cl-ic-icon{
+    @apply mr-1 text-sm
+}
+.tln-cl-ic-text{
+    @apply mr-3 text-sm font-light
+}
+
+.tln-cl-tagcont{
+    @apply mt-8 flex flex-wrap gap-5
+}
+.tln-cl-tc-tag{
+    @apply text-xs text-black-normal py-1 px-2 bg-gray-300
+}
+
+/* left  */
+.tln-c-right{
+    @apply  flex flex-col  
+}
+
+.tln-cr-text1{
+    @apply text-sm bg-blue-royal py-1 px-2 font-medium text-white-normal rounded-full
+}
+.tln-cr-text2{
+    @apply text-sm bg-gray-600 py-1 px-2 font-medium text-white-normal rounded-full
+}
+
+
+.tln-cr-btn{
+    @apply text-white-normal bg-blue-royal py-1 px-3 font-medium mt-6 font-inter rounded-md
+}
+
+@media only screen and (max-width: 850px) {
+    .talentcard{
+        @apply w-full
+    }
+}
+@media only screen and (max-width: 650px) {
+    .tln-c-right{
+        @apply hidden
+    }
+}
+@media only screen and (max-width: 650px) and (min-width:300px){
+    .tln-cl-infocont{
+        @apply flex-col
+    }
+    .tln-cl-ic-logo{
+        @apply mb-4
+    }
+}

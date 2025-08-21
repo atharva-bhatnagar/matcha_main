@@ -1,0 +1,43 @@
+.w-founderdialog{
+    @apply py-20 px-4 sm:px-6 lg:px-8 text-white-normal w-full font-inter
+}
+.wfd-subsec{
+    @apply max-w-7xl mx-auto
+}
+.wfd-ss-datacont{
+    @apply text-center mb-16
+}
+.wfd-ss-dc-title{
+    @apply text-5xl lg:text-5xl font-bold  mb-8
+}
+
+.wfd-ss-dc-text{
+    @apply text-xl max-w-4xl mx-auto mb-10
+}
+.wfd-ss-cardcont{
+    @apply w-full flex flex-wrap gap-20 justify-center
+}
+
+/* card  */
+
+.wfd-ss-card{
+    @apply w-[600px] flex flex-col px-6 py-5 rounded-xl bg-gradient-to-br from-white-bggg to-gray-bg20 border-white-bggg border-[1px] hover:bg-gradient-to-tl
+}
+.wfd-ss-cardtext{
+    @apply text-lg italic font-medium mb-5
+}
+.wfd-ss-card-imgcont{
+    @apply flex w-full items-start
+}
+.wfd-ss-card-img{
+    @apply w-[60px] h-[60px] rounded-full mr-4 border-[1px] border-blue-royal
+}
+.wfd-ss-card-ic-textcont{
+    @apply flex flex-col justify-between items-start py-1
+}
+.wfd-ss-card-ic-name{
+    @apply font-semibold mb-1 text-lg
+}
+.wfd-ss-card-ic-pos{
+    
+}

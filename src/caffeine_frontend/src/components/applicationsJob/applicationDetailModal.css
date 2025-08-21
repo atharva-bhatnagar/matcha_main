@@ -1,0 +1,67 @@
+.adm-main{
+    @apply overflow-y-auto relative  border-[1px] h-[80vh]  border-black-normal flex flex-col items-center font-inter bg-white-normal rounded-2xl text-black-normal py-6 px-8 w-[40vw] relative
+}
+.admm-title{
+    @apply text-3xl font-semibold mb-4   px-2 
+
+}
+.admm-cross{
+    @apply absolute top-6 right-6 text-3xl font-bold cursor-pointer
+}
+.admm-hr{
+    @apply w-full bg-black-normal h-[1px] overflow-y-hidden mb-10
+
+}
+.admm-datacont{
+    @apply flex flex-col items-start w-full px-5
+}
+
+/* img cont  */
+
+.admm-dc-imgcont{
+    @apply flex items-center justify-start w-full mb-6
+}
+.admm-dc-ic-img{
+    @apply w-[100px] h-[100px] rounded-full border-[1px] border-black-normal mr-4
+}
+.admm-dc-ic-name{
+    @apply text-xl font-semibold mb-3
+}
+.admm-dc-ic-email{
+    @apply font-medium
+}
+
+/* text  */
+.admm-dc-row{
+    @apply flex flex-col items-start mb-6
+}
+.admm-dc-title{
+    @apply text-lg font-semibold mb-3 text-blue-royal
+}
+.admm-dc-text{
+    @apply font-medium mb-1
+}
+.admm-dc-text em{
+    @apply font-bold
+}
+.admm-dc-tagcont{
+    @apply flex flex-wrap items-start
+}
+.admm-dc-tag{
+    @apply text-black-normal py-1 px-3 bg-gray-300 text-sm mr-2 mb-2 rounded-xl
+}
+.admm-dc-pfcont{
+    @apply flex flex-col gap-2 w-[50%]
+}
+.admm-dc-pf{
+    @apply underline text-blue-royal2 cursor-pointer text-sm w-[30%]
+}
+
+/* btncont  */
+
+.admm-dc-btncont{
+    @apply absolute right-5 top-32 flex flex-col gap-5
+}
+.admm-dc-btn{
+    @apply bg-blue-royal rounded-lg py-2 px-5 text-white-normal font-semibold mr-4
+}

@@ -1,0 +1,136 @@
+.talent-onboard-page-p2{
+    @apply font-poppins flex flex-col min-h-screen items-center justify-start bg-gray-100 py-10
+}
+.top-p2-logo{
+    @apply w-[250px] mb-1
+}
+.top-p2-mainCont{
+    @apply  w-[40vw] py-7 flex flex-col items-center rounded-2xl;
+    /* box-shadow: 0 0 10px 1px gray; */
+}
+.top-p2-mc-iconCont{
+    @apply flex items-center justify-center w-[75px] h-[75px] rounded-full  bg-blue-royal mb-4
+}
+.top-p2-mc-icon{
+    @apply text-white-normal text-4xl font-semibold 
+}
+.top-p2-mc-title{
+    @apply text-4xl font-semibold mb-4 
+}
+.top-p2-mc-text{
+    @apply opacity-70 font-medium mb-3 text-xl text-center
+}
+.top-p2-mc-levelCont{
+    @apply text-blue-royal flex items-center
+}
+.top-p2-mc-levelIcon{
+    @apply text-2xl mr-2
+}
+.top-p2-mc-levelCont p{
+    @apply text-lg font-semibold
+}
+
+.top-p2-mc-circleCont{
+    @apply flex gap-3 
+}
+.top-p2-mc-circle{
+    @apply w-[12px] h-[12px] rounded-full bg-gray-300
+}
+
+/* progress cont  */
+
+.top-p2-progressCont{
+    @apply  w-full py-7 flex flex-col items-center rounded-2xl bg-white-normal my-10;
+    box-shadow: 0 0 10px 1px gray;
+}
+.top-p2-pc-textCont{
+    @apply w-[85%] flex items-center justify-between  mb-4
+}
+.top-p2-pc-text1{
+    @apply text-lg opacity-90 font-medium
+}
+.top-p2-pc-text2{
+    @apply font-semibold text-blue-royal
+}
+.top-p2-pc-progressBar{
+    @apply w-[85%] rounded-full bg-gray-200 h-3 mb-6 flex justify-start
+}
+.top-p2-pc-progress{
+    @apply  rounded-full bg-blue-royal overflow-y-hidden h-full text-blue-royal
+}
+.top-p2-pc-text{
+    @apply w-[85%] text-sm opacity-75
+}
+
+
+/* form cont  */
+
+.top-p2-formCont{
+    @apply  w-full py-7 flex flex-col items-start rounded-2xl bg-white-normal mb-10 px-[7.5%];
+    box-shadow: 0 0 10px 1px gray;}
+.top-p2-fc-header{
+    @apply flex items-center mb-8
+}
+.top-p2-fch-iconCont{
+    @apply w-[60px] h-[60px] bg-blue-100 rounded-full flex items-center justify-center mr-4
+}
+.top-p2-fch-icon{
+    @apply text-3xl text-blue-royal
+}
+.top-p2-fch-iconCont2{
+    @apply w-[60px] h-[60px] bg-green-100 rounded-full flex items-center justify-center mr-4
+}
+.top-p2-fch-icon2{
+    @apply text-3xl text-green-700
+}
+.top-p2-fch-textCont{
+    @apply flex flex-col items-start
+}
+.top-p2-fch-tc-title{
+    @apply font-medium text-lg mb-1
+}
+.top-p2-fch-tc-text{
+    @apply text-sm opacity-70 font-medium
+}
+.top-p2-fc-inpCont{
+    @apply w-full flex mb-6
+}
+.top-p2-fc-inp{
+    @apply outline-blue-royal w-full py-3 px-3  rounded-xl border-[1px] border-gray-300
+}
+.top-p2-fc-btnCont{
+    @apply w-full flex  justify-between mb-7
+}
+.top-p2-fc-nextBtn{
+    @apply flex bg-blue-royal items-center justify-center text-white-normal w-full py-3 rounded-xl cursor-pointer
+}
+.top-p2-fc-nextBtn2{
+    @apply flex bg-blue-royal items-center justify-center text-white-normal w-[70%] py-3 rounded-xl cursor-pointer
+}
+.top-p2-fc-nextBtn-text{
+    @apply  font-semibold mr-3
+}
+.top-p2-fc-prevBtn{
+    @apply text-black-normal bg-white-normal py-3 w-[25%] border-[1px] border-black-normal rounded-xl font-medium
+}
+.top-p2-fc-nextIcon{
+    @apply text-xl
+}
+
+/* skills  */
+
+.top-p2-fc-skillCont{
+    @apply flex flex-col items-start w-full
+}
+.top-p2-fc-skills{
+    @apply flex flex-wrap gap-4 mb-6
+}
+.top-p2-fc-skillTag{
+    @apply flex py-1 px-3 bg-blue-100 rounded-full items-center
+}
+.top-p2-fc-skillText{
+    @apply text-sm font-medium text-blue-royal mr-1
+}
+.top-p2-fc-skillCross{
+    @apply text-blue-royal cursor-pointer text-lg
+}   

@@ -1,0 +1,33 @@
+.signuptalent-main{
+    @apply z-10 flex flex-col items-center w-screen min-h-screen justify-start pt-40 text-white-normal
+}
+.sut-form-cont{
+    @apply font-inter bg-white-normal py-12 flex flex-col items-start px-[3%] text-black-normal w-[45vw] mt-10 rounded-lg
+}
+.sut-fc-title{
+    @apply w-full text-blue-royal mb-6 text-3xl font-semibold
+}
+.sut-fc-text{
+    @apply w-full mb-12
+}
+.sut-fc-inp{
+    @apply mb-8 border-[1px] focus:outline-none border-black-normal rounded-lg w-[80%] py-3 px-4
+}
+.sut-fc-checkcont{
+    @apply flex w-full items-start
+}
+.sut-fc-checkbox{
+    @apply w-[25px] h-[25px] mr-4 mb-4
+}
+.sut-fc-checktext{
+    @apply  font-medium
+}
+.sut-fc-checktext em{
+    @apply text-blue-royal cursor-pointer
+}
+.sut-fc-btncont{
+    @apply flex w-[80%] justify-end my-10
+}
+.sut-fc-btn{
+    @apply text-white-normal font-semibold py-2 px-8 text-xl bg-blue-royal rounded-full
+}

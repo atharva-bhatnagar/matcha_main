@@ -1,0 +1,16 @@
+.admin-login-page{
+    @apply font-inter bg-white-bg flex flex-col w-screen h-screen items-center justify-center
+}
+.alp-box{
+    @apply bg-white-normal w-[28vw] py-7 flex flex-col items-center rounded-2xl;
+    box-shadow: 0 0 10px 1px gray;
+}
+.alp-box-title{
+    @apply text-3xl mb-10 font-semibold
+}
+.alp-box-btn{
+    @apply rounded-xl py-2 px-5 bg-blue-royal text-white-normal text-lg font-semibold mb-6
+}
+.alp-box-text{
+    @apply text-sm max-w-[80%] text-red-800 text-center
+}

@@ -1,0 +1,173 @@
+.comp-stg{
+    @apply font-poppins flex flex-col items-center pt-[23vh] pb-[15vh] w-[65vw] 
+}
+
+/* header  */
+
+.cstg-header{
+    @apply w-full py-6 px-8 rounded-xl bg-white-normal flex items-center mb-8
+}
+.cstg-head-iconCont{
+    @apply bg-blue-200 rounded-full w-[120px] h-[120px] flex items-center justify-center mr-6
+}
+.cstg-head-icon{
+    @apply text-blue-royal text-4xl
+}
+.ctsg-head-textCont{
+    @apply flex flex-col items-start
+}
+.cstg-head-title{
+    @apply text-4xl font-semibold mb-1
+}
+.cstg-head-badgeCont{
+    @apply flex items-center  mb-1 opacity-65
+}
+.cstg-head-badge{
+    @apply text-blue-royal font-semibold mr-4
+}
+.cstg-head-type{
+    @apply text-xs opacity-75 font-semibold
+}
+
+.cstg-sec2{
+    @apply w-full flex justify-between mb-8
+}
+/* s21 */
+.cstg-s21{
+    @apply flex flex-col items-start py-6 px-8 rounded-xl bg-white-normal w-[48%] cursor-pointer hover:scale-[1.01]
+}
+.cstg-s21-header{
+    @apply flex items-center mb-6
+}
+.cstg-s21h-icon{
+    @apply text-blue-royal mr-5 text-3xl
+}
+.cstg-s21-title{
+    @apply text-xl font-semibold 
+}
+.cstg-s21-progressCont{
+    @apply w-full flex flex-col mb-5
+}
+.cstg-s21-pc-textCont{
+    @apply flex items-center justify-between mb-1
+}
+.cstg-s21-pc-t1{
+    @apply opacity-65 font-semibold
+}
+.cstg-s21-pc-t2{
+    @apply text-blue-royal font-semibold
+}
+.cstg-s21-pc-progressBar{
+    @apply w-full rounded-full h-3 bg-gray-200
+}
+.cstg-s21-pc-pbar{
+    @apply w-[55%] bg-blue-royal rounded-full overflow-hidden text-blue-royal h-3
+}
+.cstg-s21-text{
+    @apply font-medium opacity-70 text-sm
+}
+
+/* s22  */
+
+.cstg-s22{
+    @apply flex flex-col items-start py-6 px-8 rounded-xl bg-white-normal w-[48%] 
+}
+.cstg-s22-header{
+    @apply flex items-center mb-6
+}
+.cstg-s22h-icon{
+    @apply text-blue-royal mr-5 text-4xl
+}
+.cstg-s22h-text{
+    @apply text-xl font-semibold 
+}
+.cstg-s22-dataCont{
+    @apply flex items-start
+}
+.cstg-s22-iconCont{
+    @apply w-[60px] h-[60px] bg-blue-200 flex justify-center items-center rounded-full mr-5
+}
+.cstg-s22-icon{
+    @apply text-blue-royal text-3xl
+}
+.cstg-s22-textCont{
+    @apply flex flex-col
+}
+.cstg-s22-tc-title{
+    @apply font-semibold text-lg
+}
+.cstg-s22-tc-text{
+    @apply text-sm font-medium opacity-65
+}
+
+/* avatar progression */
+
+.cstg-avatarProgressionCont{
+    @apply w-full py-6 px-8 rounded-xl bg-white-normal flex flex-col items-start mb-8
+}
+.cstg-apc-title{
+    @apply text-xl font-semibold mb-6
+}
+.cstg-apc-badgeList{
+    @apply w-full flex flex-wrap gap-6 mt-4
+}
+.cstg-apc-badge{
+    @apply flex flex-col rounded-lg border-[2px] py-5 px-6 w-[250px]
+}
+.cstg-apcb{
+    @apply flex
+}
+.cstg-apcb-iconCont{
+    @apply w-[45px] h-[45px] rounded-full flex justify-center items-center mr-4 bg-gray-100
+}
+.cstg-apcb-icon{
+    @apply text-xl 
+}
+.cstg-apcb-textCont{
+    @apply flex flex-col
+}
+.cstg-apcb-tc-title{
+    @apply font-semibold
+}
+.cstg-apcb-tc-text{
+    @apply text-sm opacity-70
+}
+.cstg-apc-btag{
+    @apply mt-4 text-sm opacity-70 font-semibold
+}
+
+/* phase progression  */
+
+.cstg-phaseProgressionCont{
+    @apply w-full py-6 px-8 rounded-xl bg-white-normal flex flex-col items-start mb-8
+}
+.cstg-ppc-title{
+    @apply text-xl font-semibold mb-6
+}
+.cstg-ppc-row{
+    @apply flex justify-between w-[90%] mb-6
+}
+.cstg-ppc-phase{
+    @apply flex flex-col rounded-lg border-[2px] py-5 px-6 w-[49%] 
+}
+.cstg-ppcp{
+    @apply flex 
+}
+.cstg-ppcp-iconCont{
+    @apply w-[55px] h-[55px] rounded-full flex justify-center items-center mr-4 bg-blue-200
+}
+.cstg-ppcp-icon{
+    @apply text-3xl text-blue-royal
+}
+.cstg-ppcp-textCont{
+    @apply flex flex-col
+}
+.cstg-ppcp-title{
+    @apply text-lg font-semibold
+}
+.cstg-ppcp-text{
+    @apply text-sm font-semibold opacity-55
+}
+.cstg-ppc-ptag{
+    @apply mt-6 text-sm font-semibold text-gray-400
+}

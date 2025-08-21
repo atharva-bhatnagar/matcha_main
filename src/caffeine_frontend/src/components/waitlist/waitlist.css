@@ -1,0 +1,131 @@
+.wl-main{
+    @apply flex flex-col items-start overflow-clip  min-h-screen max-h-[120vh] pt-10 pl-[7%] w-screen text-white-normal relative 
+}
+.wl-bg-cont{
+    @apply absolute  -right-[30%] h-[100vh] -top-[7%] 
+}
+.wl-bg-circle{
+    @apply  opacity-30  h-[140vh] 
+}
+.wl-ain-logo{
+    @apply w-[300px] mb-14 
+}
+.wl-infocont{
+    @apply flex flex-col items-start w-[60%] gap-10 mb-24 z-10
+}
+.wl-ic-title{
+    @apply text-8xl font-semibold
+}
+.wl-ic-subtitle{
+    @apply text-3xl mb-6
+}
+.wl-ic-inp-cont{
+    @apply flex w-[80%] border-[1px] border-white-normal rounded-2xl
+}
+.wl-ic-inp{
+    @apply bg-transparent text-xl px-10 py-3 w-[50%] focus:outline-none placeholder:text-white-normal
+}
+.wl-ic-btn{
+    @apply w-[50%] text-2xl bg-gradient-to-r from-white-bgg to-transparent rounded-2xl
+}
+.wl-builtby-cont{
+    @apply flex gap-8 items-center
+}
+.wl-bbc-text{
+    @apply text-3xl
+}
+.wl-bbc-img{
+    @apply w-[300px]
+}
+
+@media only screen and (max-width: 1200px) {
+    .wl-bg-circle{
+        @apply  hidden
+    }
+    .wl-bg-cont{
+        @apply hidden
+    }
+  }
+
+  @media only screen and (max-width: 1200px) and (min-width:800px){
+    .wl-ain-logo{
+    }
+    .wl-infocont{
+        @apply w-[80%]
+    }
+    .wl-ic-title{
+    }
+    .wl-ic-subtitle{
+    }
+    .wl-ic-inp-cont{
+    }
+    .wl-ic-inp{
+    }
+    .wl-ic-btn{
+    }
+    .wl-builtby-cont{
+        @apply flex-wrap
+    }
+    .wl-bbc-text{
+    }
+    .wl-bbc-img{
+    }
+  }
+
+  @media only screen and (max-width: 800px) and (min-width:550px) {
+    .wl-ain-logo{
+    }
+    .wl-infocont{
+        @apply w-[90%]
+    }
+    .wl-ic-title{
+        @apply text-6xl
+    }
+    .wl-ic-subtitle{
+        @apply text-xl
+    }
+    .wl-ic-inp-cont{
+        @apply w-full
+    }
+    .wl-ic-inp{
+    }
+    .wl-ic-btn{
+    }
+    .wl-builtby-cont{
+        @apply flex-wrap mb-10
+    }
+    .wl-bbc-text{
+    }
+    .wl-bbc-img{
+    }
+  }
+
+  @media only screen and (max-width: 550px)  {
+    .wl-ain-logo{
+    }
+    .wl-infocont{
+        @apply w-[90%]
+    }
+    .wl-ic-title{
+        @apply text-6xl
+    }
+    .wl-ic-subtitle{
+        @apply text-xl
+    }
+    .wl-ic-inp-cont{
+        @apply w-full flex-col gap-10 border-none
+    }
+    .wl-ic-inp{
+        @apply w-full border-[1px] border-white-normal rounded-2xl
+    }
+    .wl-ic-btn{
+        @apply w-full border-[1px] border-white-normal rounded-2xl py-2
+    }
+    .wl-builtby-cont{
+        @apply flex-wrap mb-10
+    }
+    .wl-bbc-text{
+    }
+    .wl-bbc-img{
+    }
+  }

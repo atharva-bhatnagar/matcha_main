@@ -1,0 +1,110 @@
+.talent-onboard-page-p3{
+    @apply font-poppins flex flex-col min-h-screen items-center justify-start bg-gray-100 py-10
+}
+.top-p3-logo{
+    @apply w-[250px] mb-1
+}
+.top-p3-mainCont{
+    @apply  w-[50vw] py-7 flex flex-col items-center rounded-2xl;
+    /* box-shadow: 0 0 10px 1px gray; */
+}
+.top-p3-mc-iconCont{
+    @apply flex items-center justify-center w-[75px] h-[75px] rounded-full  bg-blue-royal mb-4
+}
+.top-p3-mc-icon{
+    @apply text-white-normal text-4xl font-semibold 
+}
+.top-p3-mc-title{
+    @apply text-4xl font-semibold mb-4 
+}
+.top-p3-mc-text{
+    @apply opacity-70 font-medium mb-3 text-xl text-center
+}
+.top-p3-mc-levelCont{
+    @apply text-blue-royal flex items-center
+}
+.top-p3-mc-levelIcon{
+    @apply text-2xl mr-2
+}
+.top-p3-mc-levelCont p{
+    @apply text-lg font-semibold
+}
+
+.top-p3-mc-circleCont{
+    @apply flex gap-3 
+}
+.top-p3-mc-circle{
+    @apply w-[12px] h-[12px] rounded-full bg-gray-300
+}
+
+.top-p3-btn{
+    @apply cursor-pointer py-3 px-10 rounded-xl text-white-normal bg-blue-royal text-xl font-semibold
+}
+
+/* progress cont  */
+
+.top-p3-progressCont{
+    @apply  w-full py-7 flex flex-col items-center rounded-2xl bg-white-normal my-10;
+    box-shadow: 0 0 10px 1px gray;
+}
+.top-p3-pc-textCont{
+    @apply w-[90%] flex items-center justify-between  mb-4
+}
+.top-p3-pc-text1{
+    @apply text-lg opacity-90 font-medium
+}
+.top-p3-pc-text2{
+    @apply font-semibold text-blue-royal
+}
+.top-p3-pc-progressBar{
+    @apply w-[90%] rounded-full bg-gray-200 h-3 mb-6 flex justify-start
+}
+.top-p3-pc-progress{
+    @apply  rounded-full bg-blue-royal overflow-y-hidden h-full text-blue-royal
+}
+.top-p3-pc-text{
+    @apply w-[90%] text-sm opacity-75
+}
+
+
+/* tasks  */
+
+.top-p3-card{
+    @apply  w-full py-7 flex px-[2.5%]  items-center justify-between rounded-2xl bg-white-normal mb-10;
+    box-shadow: 0 0 10px 1px gray;
+}
+.top-p3-c-data{
+    @apply flex items-center justify-start
+}
+.top-p3-c-iconCont{
+    @apply w-[70px] h-[70px] bg-blue-100 rounded-full flex items-center justify-center mr-6
+}
+.top-p3-c-iconCont2{
+    @apply w-[70px] h-[70px] bg-green-200 rounded-full flex items-center justify-center mr-6
+}
+.top-p3-c-icon{
+    @apply text-3xl text-blue-royal
+}
+.top-p3-textCont{
+    @apply flex flex-col items-start
+}
+.top-p3-c-title{
+    @apply text-xl font-semibold mb-2
+}
+.top-p3-c-text{
+    @apply font-medium mb-2 text-sm opacity-70
+}
+.top-p3-c-progressText{
+    @apply flex text-yellow-500 font-semibold text-sm items-center
+}
+.top-p3-c-progressIcon{
+    @apply mr-2 text-lg
+}
+.top-p3-c-btn{
+    @apply py-2 px-5 rounded-xl text-white-normal bg-blue-royal text-lg font-semibold
+}
+
+.top-p3-c-btn2{
+    @apply py-2 px-5 rounded-xl text-green-600 bg-green-100 text-lg font-semibold
+}
+

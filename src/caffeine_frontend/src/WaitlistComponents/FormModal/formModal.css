@@ -1,0 +1,55 @@
+.wfm{
+    @apply border-[1px] border-black-normal font-inter rounded-xl flex flex-col items-center w-[600px]  bg-white-normal px-8 pt-36 pb-10 relative text-black-normal min-w-[320px]
+}
+.wfm-close{
+    @apply absolute opacity-40 top-5 right-6 cursor-pointer
+}
+.wfm-logo{
+    @apply w-[200px] absolute top-7 left-8
+}
+.wfm-inp-cont{
+    @apply flex flex-col items-start w-full mb-7
+}
+.wfm-inp-p{
+    @apply text-[1rem] font-semibold mb-1 max-w-[90%]
+}
+.wfm-inp{
+    @apply py-3 px-3  rounded-lg border-[1px] w-full focus:outline-none
+}
+
+/* check list  */
+/* .wfm-checkList{
+    @apply flex flex-wrap gap-y-4 justify-start mt-4 
+}
+.wfm-check-cont{
+    @apply w-[40%] flex items-start justify-start mr-3
+}
+.wfm-check{
+    @apply mr-3 size-4 cursor-pointer
+}
+.wfm-checkText{
+    @apply text-[0.9rem] font-medium
+} */
+
+/* check  */
+.wfm-checkCont{
+    @apply flex items-start gap-3 mt-10
+}
+.wfm-check{
+    @apply w-[40px] h-[40px]
+}
+.wfm-check-text{
+    @apply text-sm
+}
+
+/* btn  */
+.wfm-submit{
+    @apply w-full py-3 text-center text-lg font-semibold text-white-normal bg-blue-royal rounded-lg mt-6
+}
+
+
+@media only screen and (max-width: 600px)  {
+    .wfm{
+        @apply w-[95%]
+    }
+}

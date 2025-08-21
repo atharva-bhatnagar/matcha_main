@@ -1,0 +1,67 @@
+.ApplicationForTalentCard{
+    @apply w-full shadow-md shadow-black-bg z-20  rounded-2xl bg-white-normal text-black-normal flex pt-7 pb-3 px-8 items-start justify-between gap-40
+}
+.ApplicationForTalentCard:hover{
+    @apply  shadow-black-bg shadow-lg scale-[1.001];
+    transition: 0.2s;
+}
+/* right  */
+.aftc-left{
+    @apply flex flex-col items-start
+}
+.aftcl-infocont{
+    @apply flex items-start mb-6
+}
+.aftcl-ic-logo{
+    @apply w-[100px] h-[100px] rounded-full mr-5
+}
+.aftcl-ic-info{
+    @apply flex flex-col gap-2
+}
+.aftcl-ic-title{
+    @apply text-xl font-medium mb-1 cursor-pointer
+}
+.aftcl-ic-company{
+    @apply text-blue-royal font-semibold mr-5
+}
+.aftcl-ic-row{
+    @apply flex items-center
+}
+.aftcl-ic-icon{
+    @apply mr-1 text-sm
+}
+.aftcl-ic-text{
+    @apply mr-3 text-sm font-light
+}
+
+.aftcl-tagcont{
+    @apply mt-8 flex flex-wrap gap-5
+}
+.aftcl-tc-tag{
+    @apply text-xs text-black-normal py-1 px-2 bg-gray-300
+}
+
+/* left  */
+.aftc-right{
+    @apply  flex flex-col items-start 
+}
+.aftcr-row{
+    @apply flex pb-2
+}
+.aftcr-icon{
+    @apply text-sm mr-2 
+}
+.aftcr-text{
+    @apply text-sm font-light
+}
+
+.aftcr-status1{
+    @apply w-[80px] text-center text-white-normal font-medium py-1 px-2 bg-green-600 text-sm rounded-full mb-4
+}
+.aftcr-status2{
+    @apply w-[80px] text-center text-white-normal font-medium py-1 px-2 bg-red-600 text-sm rounded-full mb-4
+}
+
+.aftcr-apply-btn{
+    @apply text-white-normal bg-blue-royal py-1 px-3 font-medium mt-6 font-inter rounded-md
+}

@@ -1,0 +1,180 @@
+.abt-new{
+    @apply flex flex-col items-center w-screen pt-40 font-inter
+}
+
+/* hero  */
+.abtn-hero{
+    @apply flex flex-col items-center w-[80%] text-white-normal text-center py-28
+}
+.abtn-h-title{
+    @apply text-6xl font-medium mb-14
+}
+.abtn-h-text{
+    @apply text-2xl mb-20
+}
+.abtn-h-btncont{
+    @apply flex items-center w-[40%] font-inter mb-12
+
+}
+.abtn-h-btn1{
+    @apply text-xl bg-white-bggg rounded-2xl py-3 w-[40%] font-medium mr-8
+}
+.abtn-h-btn2{
+    @apply text-xl bg-white-normal text-blue-royal rounded-2xl py-3 w-[40%] font-medium
+
+}
+.abtn-h-built{
+    @apply flex items-center
+}
+.abtn-h-builtText{
+    @apply text-2xl font-semibold
+}
+.abtn-h-builtIcon{
+    @apply w-[300px] cursor-pointer
+}
+
+/* mission  */
+.abtn-om-cont{
+    @apply flex 
+}
+
+.abtn-mission{
+    @apply text-black-normal bg-white-normal pt-20 pb-20 w-[50vw] flex flex-col items-center text-center border-t-[1px] border-t-blue-royal
+}
+.abtn-m-title{
+    @apply text-6xl mb-14 font-semibold
+}
+.abtn-m-img{
+    @apply w-[300px] mb-10
+}
+.abtn-m-text{
+    @apply text-2xl max-w-[70%]
+}
+
+/* origin  */
+
+.abtn-origins{
+    @apply flex flex-col items-center text-white-normal pt-20 w-[50vw] border-b-white-normal border-b-[1px]
+}
+.abtn-o-title{
+    @apply text-6xl mb-14 font-medium
+}
+.abtn-o-card{
+    @apply w-[60%]  mb-14 flex justify-start items-center py-2 px-3 rounded-xl 
+}
+/* .abtn-o-img{
+    @apply w-[150px] h-[150px] rounded-full border-[1px] border-white-normal mr-4
+} */
+ .abtn-o-img{
+    @apply w-[200px] mb-10
+ }
+.abtn-o-textCont{
+    @apply flex flex-col items-start
+}
+.abtn-o-name{
+    @apply text-3xl mb-3 font-semibold
+}
+.abtn-o-est{    
+    @apply text-lg
+}
+.abtn-o-text{
+    @apply text-xl max-w-[60%] mb-10 text-center
+}
+
+/* features  */
+
+.abtn-features{
+    @apply w-screen bg-white-normal text-black-normal flex flex-col items-center py-28
+}
+.abtn-f-title{
+    @apply text-6xl mb-10 font-semibold
+}
+.abtn-f-text{
+    @apply text-2xl mb-10
+}
+.abtn-f-cardCont{
+    @apply flex flex-wrap w-[60%] gap-10 mb-14 justify-center
+}
+.abtn-f-card{
+    @apply w-[400px] flex flex-col py-4 px-3 rounded-xl bg-white-normal hover:border-blue-royal border-[2px]
+}
+.abtn-f-cardIconCont{
+    @apply flex mb-6 
+}
+.abtn-f-cardIcon{
+    @apply text-3xl text-blue-royal mr-3
+}
+.abtn-f-cardTitle{
+    @apply text-2xl font-semibold
+}
+.abtn-f-cardText{
+    /* @apply text-lg */
+}
+.abtn-f-text2{
+    @apply text-lg max-w-[50%] text-center
+}
+
+/* vision  */
+
+.abtn-vision{
+    @apply flex flex-col items-center text-white-normal pt-28 pb-16 w-screen
+}
+.abtn-v-title{
+    @apply text-6xl mb-14 font-semibold
+}
+.abtn-v-text{
+    @apply text-2xl mb-10 max-w-[60%] text-center
+}
+.abtn-v-img{
+    @apply w-[250px] mb-10
+}
+
+/* team  */
+
+.abtn-team{
+    @apply w-screen bg-white-normal text-black-normal flex flex-col items-center py-28
+}
+.abtn-t-title{
+    @apply text-6xl mb-10 font-semibold 
+}
+.abtn-t-text{
+    @apply text-2xl mb-6 max-w-[60%] text-center
+}
+.abtn-t-cardCont{
+    @apply flex flex-wrap max-w-[80%] mt-10 gap-14
+}
+.abtn-t-card{
+    @apply flex flex-col items-center hover:scale-[1.05]
+}
+.abtn-t-cardImg{
+    @apply w-[225px] h-[225px] mb-4 rounded-lg
+}
+.abtn-t-cardText{
+    @apply text-xl font-semibold mb-1
+}
+.abtn-t-cardText2{
+    @apply  font-semibold opacity-45 mb-2
+}
+.abtn-t-iconRow{
+    @apply flex gap-2
+}
+.abtn-t-icon{
+    @apply text-2xl cursor-pointer
+}
+/* call  */
+
+.abtn-call{
+    @apply flex flex-col items-center text-white-normal pt-28 pb-16 w-screen
+
+}
+.abtn-c-title{
+    @apply text-6xl mb-14 font-semibold
+
+}
+.abtn-c-text{
+    @apply text-2xl mb-6 max-w-[60%] text-center
+
+}
+.abtn-c-btn{
+    @apply mt-10 bg-gradient-to-br hover:bg-gradient-to-tr from-white-bggg to-gray-bg30 px-20 rounded-xl py-2 text-xl font-semibold text-white-normal
+}

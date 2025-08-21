@@ -1,0 +1,203 @@
+.w-features{
+    @apply min-h-[80vh] py-20 px-4 text-black-normal font-poppins bg-white-normal w-screen flex flex-col items-center
+}
+.wft-subsec{
+    @apply  mx-auto
+}
+.wft-ss-datacont{
+    @apply text-center mb-16
+}
+.wft-ss-dc-title{
+    @apply text-5xl  font-bold  mb-8
+}
+
+.wft-ss-dc-text{
+    @apply text-xl max-w-4xl mx-auto mb-10
+}
+
+
+/* card  */
+
+.wft-ss-cardcont{
+    @apply flex flex-wrap w-full justify-center  gap-16 items-start
+}   
+.wft-ss-card{
+    @apply bg-white-normal flex flex-col items-start py-6 px-6 rounded-xl w-[25vw]  sm:min-w-[320px] border-[2px] hover:scale-[1.01]
+}
+.wft-ss-card-title-row{
+    @apply flex items-center mb-4
+}
+.wft-ss-card-title{
+    @apply text-xl font-semibold
+}
+.wft-ss-card-title-icon-cont{
+    @apply w-[80px] h-[80px] flex flex-col items-center justify-center
+}
+.wft-ss-card-title-icon{
+    @apply text-3xl text-blue-royal mr-3
+}
+
+.wft-ss-card-text{
+    @apply  mb-6 text-lg
+}
+
+.wft-ss-card-row{
+    @apply flex items-center mb-4
+}
+.wft-ss-card-rowtext{
+    @apply text-[1rem] flex items-start
+}
+.wft-ss-card-rowtext2{
+    @apply text-[1rem]  mb-4 ml-10
+}
+.wft-ss-card-rowtext p{
+    @apply  mr-2 font-medium
+}
+.wft-ss-card-rowicon{
+    @apply text-green-500 text-2xl mr-2 w-[30px]
+}
+
+.wft-ss-card-btn{
+    @apply text-white-normal bg-blue-royal py-2 px-5 ml-4 my-3 rounded-lg font-semibold hover:scale-[1.1]
+}
+
+/* pricing cont  */
+.wft-ss-pricingCont-sup{
+    @apply flex flex-col items-center w-full mt-8
+}
+.wft-ss-pricingTitle{
+    @apply text-4xl mt-10 mb-6 font-semibold text-center
+}
+.wft-ss-pricing-text{
+    @apply text-xl mb-14 text-center
+}
+.wft-ss-pricingCont{
+    @apply flex w-full bg-white-normal flex-wrap justify-center  gap-10
+}
+
+
+/* subs comp  */
+.wft-scc-sc-ps-card{
+    @apply hover:scale-[1.03] cursor-pointer border-[1px] font-inter relative flex flex-col items-center justify-start w-[400px] bg-white-normal text-black-normal rounded-lg pt-6 pb-14 px-4
+}
+.wft-scc-sc-psc-popular{
+    @apply text-white-normal bg-blue-royal -top-3 absolute text-sm font-semibold px-3 py-1 rounded-full
+}
+.wft-scc-sc-psc-title{
+    @apply text-2xl mt-4 mb-2 font-semibold 
+}
+.wft-scc-sc-psc-text{
+    @apply text-lg text-left mb-8
+}
+.wft-scc-sc-psc-desc{
+    @apply  mb-6
+}
+.wft-scc-sc-psc-price{
+    @apply text-3xl font-bold mb-10 flex items-end
+}
+.wft-scc-sc-psc-price em{
+    @apply text-lg font-normal ml-1
+}
+.wft-scc-sc-psc-featureCont{
+    @apply flex flex-col w-[80%] items-center justify-center mb-10
+}
+.wft-scc-sc-psc-fc-row{
+    @apply flex w-full   mb-2 
+}
+.wft-scc-sc-psc-fcr-title{
+    @apply  font-semibold text-xl w-[50%]
+}
+.wft-scc-sc-psc-fcr-feature{
+    @apply flex justify-center items-center
+}
+.wft-scc-sc-psc-fcr-featureIcon1{
+    @apply text-green-600 mr-2 text-lg
+}
+.wft-scc-sc-psc-fcr-featureIcon2{
+    @apply text-red-600 mr-2 text-lg
+}
+.wft-scc-sc-psc-fcr-featureText{
+    /* @apply font-semibold text-lg */
+}
+.wft-scc-sc-psc-fcr-extra{
+    @apply w-[50%]
+}
+.wft-scc-sc-psc-btn{
+    @apply absolute  bottom-0 text-xl font-semibold w-[80%] mb-4 text-white-normal bg-blue-royal rounded-full py-3
+}
+
+
+
+
+/* subs talent  */
+
+.wft-stc-sc-ps-card{
+    @apply hover:scale-[1.03] cursor-pointer  border-[1px] font-inter relative flex flex-col items-center justify-start w-[400px] bg-white-normal text-black-normal rounded-lg pt-6 pb-14 px-4
+}
+.wft-stc-sc-psc-popular{
+    @apply text-white-normal bg-blue-royal -top-3 absolute text-sm font-semibold px-3 py-1 rounded-full
+}
+.wft-stc-sc-psc-title{
+    @apply text-2xl mt-4 mb-2 font-semibold 
+}
+.wft-stc-sc-psc-desc{
+    @apply  mb-6
+}
+.wft-stc-sc-psc-text{
+    @apply text-lg text-left mb-8
+}
+.wft-stc-sc-psc-price{
+    @apply text-3xl font-bold mb-10 flex items-end
+}
+.wft-stc-sc-psc-price em{
+    @apply text-lg font-normal ml-1
+}
+.wft-stc-sc-psc-price2{
+    @apply text-3xl font-bold mb-3 flex items-end
+}
+.wft-stc-sc-psc-price2 em{
+    @apply text-lg font-normal ml-1
+}
+.wft-stc-sc-psc-monthly{
+    @apply  mb-6 font-bold
+}
+.wft-stc-sc-psc-featureCont{
+    @apply flex flex-col w-[80%] items-center justify-center mb-10
+}
+.wft-stc-sc-psc-fc-row{
+    @apply flex w-full   mb-2 
+}
+.wft-stc-sc-psc-fcr-title{
+    @apply  font-semibold text-xl w-[50%]
+}
+.wft-stc-sc-psc-fcr-feature{
+    @apply flex justify-center items-center
+}
+.wft-stc-sc-psc-fcr-featureIcon1{
+    @apply text-green-600 mr-2 text-lg
+}
+.wft-stc-sc-psc-fcr-featureIcon2{
+    @apply text-red-600 mr-2 text-lg
+}
+.wft-stc-sc-psc-fcr-featureText{
+    /* @apply font-semibold text-lg */
+}
+.wft-stc-sc-psc-fcr-extra{
+    @apply w-[50%]
+}
+
+.wft-stc-sc-psc-btn{
+    @apply absolute  bottom-0 text-xl font-semibold w-[80%] mb-4 text-white-normal bg-blue-royal rounded-full py-3
+}
+
+
+
+@media only screen and (max-width: 450px){
+    .wft-scc-sc-ps-card{
+        @apply w-[95%]
+    }
+    .wft-stc-sc-ps-card{
+        @apply w-[95%]
+
+    }
+}

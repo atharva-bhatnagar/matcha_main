@@ -1,0 +1,47 @@
+.detail-job-main{
+    @apply z-10 flex flex-col items-center w-screen min-h-screen justify-start pt-44 text-white-normal
+}
+.djm-card-cont{
+    @apply w-[70%] mb-20
+}
+
+/* desc cont  */
+.djm-desc-cont{
+    @apply w-[70%] bg-white-normal text-black-normal py-10 px-[5vw] rounded-lg 
+}
+.djm-dc-title{
+    @apply font-inter font-semibold mb-3 text-3xl  
+}
+.djm-dc-hr{
+    @apply w-full overflow-hidden h-[2px] bg-black-normal  mb-8
+}
+.djm-dc-subtitle1{
+    @apply text-2xl mb-5 font-semibold font-inter  
+}
+.djm-dc-subtitle2{
+    @apply text-xl mb-5 font-semibold font-inter  
+}
+.djm-dc-text{
+    @apply  mb-6 w-[90%] font-inter text-lg
+}
+.djm-dc-list-header{
+    @apply mb-5 font-semibold font-inter text-xl
+}
+.djm-dc-list-ul{
+    @apply mb-7 list-disc ml-6
+}
+.djm-dc-list-el{
+    @apply  mb-1 w-[70%] font-inter text-lg
+}
+.djm-dc-btncont{
+
+}
+
+/* btn cont  */
+
+.djm-dc-btncont{
+    @apply flex gap-10 my-8
+}
+.djm-dc-btn{
+    @apply bg-blue-royal text-lg rounded-lg py-2 px-5 text-white-normal font-inter font-bold
+}

@@ -1,0 +1,29 @@
+.w-footer-sec{
+    @apply w-full bg-white-normal pb-10 pt-8 pl-[10vw] text-black-normal
+}
+
+.wfs-logo{
+    @apply w-[300px] cursor-pointer
+}
+
+.wfs-datacont{
+    @apply flex gap-5 items-center w-[75%] justify-between
+}
+.wfs-dc-copyright{
+    @apply text-xl opacity-40
+}
+.wfs-dc-icons{
+    @apply flex gap-10
+}
+.wfs-dc-icon{
+    @apply text-3xl cursor-pointer hover:text-blue-royal
+}
+
+@media only screen and (max-width: 750px){
+    .wfs-datacont{
+        @apply flex flex-col items-start w-[95%]
+    }
+    .wfs-dc-copyright{
+        @apply text-sm
+    }
+}

@@ -1,0 +1,53 @@
+.admin-wait-page{
+    @apply font-inter bg-white-bg flex flex-col w-screen min-h-screen items-center py-20
+}
+.awp-mainCont{
+    @apply bg-white-normal w-[60vw] py-7 flex flex-col items-center rounded-2xl;
+    box-shadow: 0 0 10px 1px gray;
+}
+.awp-title{
+    @apply text-4xl mb-4 font-semibold
+}
+.awp-text{
+    @apply text-xl max-w-[80%]  text-center mb-6
+}
+.awp-btn{
+    @apply text-white-normal bg-blue-royal rounded-lg py-2 px-5 font-semibold mb-8
+}
+
+/* list cont  */
+.awp-listCont{
+    @apply flex flex-col items-start w-[80%]
+}
+.awp-lc-text{
+    @apply text-lg font-medium mb-3
+}
+.awp-lc-btnCont{
+    @apply flex w-full items-center justify-start mb-6
+}
+.awp-lc-btn{
+    @apply text-white-normal bg-blue-royal rounded-lg py-2 px-5 font-semibold
+}
+
+/* list  */
+.awp-list{
+    @apply w-full flex flex-col gap-6
+}
+.awp-item{
+    @apply w-full bg-white-bg rounded-lg flex flex-col items-start py-5 px-5
+}
+.awp-i-header{
+    @apply font-semibold flex w-full items-center justify-between mb-4
+}
+.awp-ih-detail{
+    @apply text-sm underline text-blue-royal cursor-pointer
+}
+.awp-i-data{
+    @apply flex flex-col items-start mb-2
+}
+.awp-id-textCont{
+    @apply flex items-start text-blue-royal font-semibold mb-2
+}
+.awp-id-text{
+    @apply text-black-normal ml-3
+}

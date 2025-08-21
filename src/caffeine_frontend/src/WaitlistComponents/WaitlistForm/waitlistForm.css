@@ -1,0 +1,68 @@
+.w-joinform{
+    @apply min-h-[80vh] py-20 px-4 text-black-normal font-poppins bg-white-normal w-full flex flex-col items-center
+}
+.wjf-subsec{
+    @apply  mx-auto
+}
+.wjf-ss-datacont{
+    @apply text-center mb-16
+}
+.wjf-ss-dc-title{
+    @apply text-5xl  font-bold  mb-8
+}
+
+.wjf-ss-dc-text{
+    @apply text-xl max-w-4xl mx-auto mb-10
+}
+
+
+/* form  */
+
+.wjf-formcont{
+    @apply flex flex-col items-center px-10 py-6 bg-gray-bg20 rounded-xl border-[1px] border-black-normal
+}
+.wjf-fc-message{
+    @apply w-full relative 
+}
+.wjf-fc-textarea{
+    @apply mb-8 border-[1px] bg-white-normal focus:outline-none border-black-normal rounded-lg w-full py-3 px-4
+}
+
+.wjf-fc-ti-inpcont{
+    @apply w-[45%] relative
+}
+
+.wjf-fc-label{
+    @apply absolute -top-3 bg-white-normal z-20 pr-3 left-3 pl-1 font-semibold
+}
+.wjf-fc-inp{
+    @apply mb-8 border-[1px] bg-white-normal focus:outline-none border-black-normal rounded-lg w-full py-3 px-4
+}
+.wjf-fc-row{
+    @apply flex justify-between items-center gap-[10%] w-full mb-3
+}
+.wjf-fc-inpcont-full{
+    @apply relative w-full
+}
+.wjf-joinbtn{
+    @apply bg-blue-royal w-[60%] text-xl font-semibold py-2 text-white-normal rounded-xl
+}
+
+.wjf-fcr-selectcont{
+    @apply w-full relative 
+}
+.wjf-fcr-selectlabel{
+    @apply absolute -top-3 bg-white-normal z-20 pr-3 left-3 pl-1 font-semibold
+}
+.wjf-fcr-select{
+    @apply mb-8 border-[1px] bg-white-normal focus:outline-none border-black-normal rounded-lg w-full py-3 px-4
+}
+.wjf-fcr-option{
+    @apply mb-8 border-[1px] focus:outline-none border-black-normal rounded-lg w-full py-3 px-4
+}
+
+@media only screen and (max-width: 600px){
+    .wjf-joinbtn{
+        @apply w-full
+    }
+}

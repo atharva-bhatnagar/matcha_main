@@ -1,0 +1,45 @@
+.jobs-main{
+    @apply z-10 flex flex-col items-center w-screen min-h-screen justify-start pt-40 text-white-normal
+
+}
+.jbsm-search-sec{
+    @apply w-screen bg-gray-bg20 pt-16 pb-10 flex flex-col items-center mb-28
+}
+/* search  */
+
+.jbsm-ss-search-cont{
+    @apply flex bg-white-normal mb-8 w-[35%] rounded-2xl items-center px-3
+}
+.jbsm-ss-search-icon{
+    @apply text-blue-royal opacity-30 text-4xl 
+}
+.jbsm-ss-search-inp{
+    @apply border-none text-xl text-black-normal py-3 px-4 focus:outline-none
+}
+.jbsm-ss-tagcont{
+    @apply flex flex-wrap justify-center w-[50%] gap-x-3 gap-y-2
+}
+.jbsm-ss-tag{
+    @apply text-blue-royal bg-white-normal  py-1 px-3 text-sm cursor-pointer rounded-md z-30
+}
+
+/* listing  */
+
+.jbsm-listing-sec{
+    @apply flex flex-col items-start w-[90%]
+}
+.jbsm-ls-title{
+    @apply text-4xl font-inter font-medium mb-4
+}
+.jbsm-ls-text{
+    @apply font-inter mb-3 font-light
+}
+.jbsm-ls-line{
+    @apply h-[1px] bg-white-normal mb-16 overflow-hidden w-full
+}
+.jbsm-ls-list{
+    @apply w-full flex flex-col gap-10 mb-20 items-start
+}
+.jbsm-ls-empty{
+    @apply text-xl
+}

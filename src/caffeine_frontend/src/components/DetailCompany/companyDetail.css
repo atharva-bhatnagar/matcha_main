@@ -1,0 +1,56 @@
+.detail-company-main{
+    @apply z-10 flex flex-col items-center w-screen min-h-screen justify-start pt-44 text-white-normal
+}
+.dcm-card-cont{
+    @apply w-[80%] mb-20
+}
+/* profile cont   */
+
+.dcm-profile-cont{
+    @apply mb-16 w-[90%] flex flex-col items-start bg-white-normal text-black-normal rounded-md py-10 px-[5vw]
+}
+.dcm-pc-title{
+    @apply font-inter text-3xl font-medium mb-3 text-blue-royal
+}
+.dcm-pc-hr{
+    @apply w-full overflow-hidden h-[1px] mb-6 bg-black-normal
+}
+.dcm-pc-infocont{
+    @apply flex items-start justify-between w-full
+}
+.dcm-pc-ic-text{
+    @apply  w-[60%] font-inter text-lg
+}
+.dcm-pc-ic-info{
+    @apply w-[25%] flex flex-col items-start rounded-lg  py-5 px-5;
+    box-shadow: 0 0 0 1px royalblue;
+}
+.dcm-pc-ic-row{
+    @apply flex items-center gap-3 mb-6
+}
+.dcm-pc-ic-icon{
+    @apply text-blue-royal text-xl
+}
+.dcm-pc-ic-text-cont{
+    @apply flex flex-col items-start 
+}
+.dcm-pc-ic-text1{
+    @apply font-medium
+}
+.dcm-pc-ic-text2{
+    @apply font-light
+}
+
+/* job cont  */
+.dcm-jobcont{
+    @apply w-[90%] flex flex-col items-start
+}
+.dcm-jc-title{
+    @apply text-xl font-inter font-medium mb-3
+}
+.dcm-jc-hr{
+    @apply w-full h-[1px] mb-10 overflow-hidden bg-white-normal
+}
+.dcm-jc-list{
+    @apply flex flex-col gap-10 w-full
+}

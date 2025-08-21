@@ -1,0 +1,53 @@
+.w-earlybenefits{
+    @apply min-h-[80vh] py-20 px-4 text-black-normal font-poppins bg-white-normal w-full flex flex-col items-center
+}
+.web-subsec{
+    @apply  mx-auto
+}
+.web-ss-datacont{
+    @apply text-center mb-16
+}
+.web-ss-dc-title{
+    @apply text-5xl  font-bold  mb-8
+}
+
+.web-ss-dc-text{
+    @apply text-xl max-w-4xl mx-auto mb-10
+}
+
+
+/* card  */
+
+.web-ss-cardcont{
+    @apply flex flex-wrap w-full justify-center items-center gap-16
+}   
+.web-ss-card{
+    @apply bg-white-normal flex flex-col items-start py-6 px-6 rounded-xl w-[500px] hover:border-blue-royal hover:border-[1px] border-[2px] sm:min-w-[320px] 
+}
+.web-ss-card-title-row{
+    @apply flex items-center mb-6
+}
+.web-ss-card-title{
+    @apply text-xl font-semibold
+}
+.web-ss-card-title-icon{
+    @apply text-3xl text-blue-royal mr-3
+}
+.web-ss-card-row{
+    @apply flex items-start mb-4 
+}
+.web-ss-card-rowtext{
+    /* @apply text-sm */
+}
+.web-ss-card-rowicon{
+    @apply text-blue-royal text-2xl mr-2
+}
+.web-ss-card-btn{
+    @apply text-white-normal font-semibold w-full py-3 text-center rounded-lg bg-blue-royal mt-4 text-lg
+}
+
+@media only screen and (max-width: 600px){
+    .web-ss-card{
+        @apply min-w-[300px] w-[95%]
+    }
+}

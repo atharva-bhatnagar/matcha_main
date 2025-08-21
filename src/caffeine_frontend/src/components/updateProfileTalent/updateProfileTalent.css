@@ -1,0 +1,165 @@
+.updateprofiletalent-main{
+    @apply z-10 flex flex-col items-center w-screen min-h-screen justify-start pt-40 text-white-normal
+}
+.upt-formcont{
+    @apply font-inter bg-white-normal py-12 flex flex-col items-start px-[3%] text-black-normal w-[75vw] mt-10 rounded-lg
+}
+.upt-fc-title{
+    @apply w-full mb-6 text-3xl font-semibold
+}
+.upt-fc-text{
+    @apply w-full mb-12 text-lg
+}
+
+/* sec1  */
+
+.upt-fc-sec1{
+    @apply flex w-full items-center mb-6
+}
+.upt-fc-sec1-inpcont{
+    @apply flex flex-col items-center w-[45%] gap-4 mr-[10%]
+}
+.upt-fc-inputcont-s1{
+    @apply w-full relative 
+}
+.upt-fc-label-s1{
+    @apply absolute -top-3 bg-white-normal z-20 pr-3 left-3 pl-1 font-semibold
+}
+.upt-fc-inp-s1{
+    @apply mb-8 border-[1px] focus:outline-none border-black-normal rounded-lg w-full py-3 px-4
+}
+
+.upt-fc-sec1-imgcont{
+    @apply flex flex-col items-center w-[45%]
+}
+.upt-fc-profLogo{
+    @apply rounded-full w-[240px] h-[240px] object-contain border-[1px] border-black-normal
+}
+.upt-fc-logocont{
+    @apply bg-gray-200 rounded-full w-[240px] h-[240px] flex flex-col items-center justify-center
+}
+.upt-fc-logoicon{
+    @apply text-4xl
+}
+.upt-fc-sec1-imgtext{
+    @apply font-semibold mt-4
+}
+
+/* row  */
+.upt-fc-row{
+    @apply flex justify-between items-center gap-[10%] w-full mb-6
+}
+.upt-fcr-selectcont{
+    @apply w-[45%] relative 
+}
+.upt-fcr-selectlabel{
+    @apply absolute -top-3 bg-white-normal z-20 pr-3 left-3 pl-1 font-semibold
+}
+.upt-fcr-select{
+    @apply mb-8 border-[1px] bg-white-normal focus:outline-none border-black-normal rounded-lg w-full py-3 px-4
+}
+.upt-fcr-option{
+    @apply mb-8 border-[1px] focus:outline-none border-black-normal rounded-lg w-full py-3 px-4
+}
+
+.upt-fc-taglinecont{
+    @apply w-full relative 
+}
+.upt-fc-label{
+    @apply absolute -top-3 bg-white-normal z-20 pr-3 left-3 pl-1 font-semibold
+}
+.upt-fc-inp{
+    @apply mb-8 border-[1px] bg-white-normal focus:outline-none border-black-normal rounded-lg w-full py-3 px-4
+}
+
+
+.upt-fc-compdesc{
+    @apply w-full relative 
+}
+.upt-fc-textarea{
+    @apply mb-8 border-[1px] bg-white-normal focus:outline-none border-black-normal rounded-lg w-full py-3 px-4
+}
+.upt-fc-twoinp{
+    @apply flex justify-between gap-[10%] w-full
+}
+.upt-fc-ti-inpcont{
+    @apply w-[45%] relative
+}
+
+/* tags  */
+
+.upt-fc-imptags{
+    @apply w-full relative
+}
+.upt-fc-it-inp{
+    @apply  bg-white-normal focus:outline-none rounded-lg w-full py-3 px-4
+
+}
+
+.upt-fc-tags{
+    @apply flex flex-wrap gap-4 py-4
+}
+.upt-fc-tag{
+    @apply flex gap-2 py-2 px-3 rounded-lg bg-gray-200
+}
+.upt-fc-tagtext{
+    @apply font-semibold
+}
+.upt-fc-tagicon{
+    @apply cursor-pointer
+}
+
+/* switch  */
+.upt-fc-switchcont{
+    @apply w-full flex justify-end items-center mb-10
+}
+.upt-fc-switchrow{
+    @apply flex gap-4 items-center ml-10
+}
+.upt-fc-switchtext{
+    @apply font-semibold
+}
+.upt-fc-switchicon{
+    @apply text-xl cursor-pointer
+}
+.upt-fc-switch{
+    @apply bg-black-normal
+}
+
+/* btn  */
+
+.upt-fc-submitcont{
+    @apply w-full flex justify-end my-10
+}
+.upt-fc-submit{
+    @apply text-lg py-2 px-5 rounded-lg bg-blue-royal text-white-normal font-semibold
+}
+
+/* attachments  */
+.upt-fc-attachmentcont{
+    @apply flex flex-col items-start w-full relative
+}
+.upt-fc-ac-textcont{
+    @apply flex flex-col items-start
+}
+.upt-fc-ac-textcont span{
+    @apply flex items-center gap-4
+}
+.upt-fc-ac-title{
+    @apply text-2xl font-semibold mb-4
+}
+.upt-fc-ac-title2{
+    @apply mb-5
+}
+.upt-fc-ac-addbtn{
+    @apply absolute right-0 top-6 text-lg py-2 px-5 rounded-lg bg-blue-royal text-white-normal font-semibold
+}
+.upt-fc-ac-hr{
+    @apply w-full bg-black-normal overflow-y-hidden h-[1px]
+}
+.upt-fc-ac-attachlist{
+    @apply flex flex-wrap w-full mt-10 mb-20 gap-5
+}
+.upt-fc-ac-attach{
+    @apply font-semibold bg-gray-200 py-2 px-4
+}

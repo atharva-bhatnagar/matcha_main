@@ -1,0 +1,27 @@
+{
+  "canisters": {
+    "caffeine_backend": {
+      "candid": "src/caffeine_backend/caffeine_backend.did",
+      "package": "caffeine_backend",
+      "type": "rust"
+    },
+    "caffeine_frontend": {
+      "dependencies": [
+        "caffeine_backend"
+      ],
+      "source": [
+        "src/caffeine_frontend/dist"
+      ],
+      "type": "assets",
+      "workspace": "caffeine_frontend"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}

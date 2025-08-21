@@ -1,0 +1,89 @@
+.companycard{
+    @apply relative shadow-md shadow-black-bg z-20 w-[100%] rounded-2xl bg-white-normal text-black-normal flex pt-7 pb-3 px-8 items-start justify-between
+}
+.companycard:hover{
+    @apply  shadow-black-bg shadow-lg scale-[1.001];
+    transition: 0.2s;
+}
+/* right  */
+.comp-c-left{
+    @apply flex flex-col items-start
+}
+.comp-cl-infocont{
+    @apply flex items-start mb-6
+}
+.comp-cl-ic-logo{
+    @apply w-[100px] h-[100px] rounded-full mr-5 border-[1px] border-black-normal
+}
+.comp-cl-ic-info{
+    @apply flex flex-col gap-2
+}
+.comp-cl-ic-title{
+    @apply text-2xl font-medium  cursor-pointer text-blue-royal
+}
+.comp-cl-ic-desc{
+    @apply  font-semibold mr-5 text-sm
+}
+.comp-cl-ic-row{
+    @apply flex items-center
+}
+.comp-cl-ic-icon{
+    @apply mr-1 text-sm
+}
+.comp-cl-ic-text{
+    @apply mr-3 text-sm font-light
+}
+
+.comp-cl-tagcont{
+    @apply mt-8 flex flex-wrap gap-5
+}
+.comp-cl-tc-tag{
+    @apply text-xs text-black-normal py-1 px-2 bg-gray-300
+}
+
+/* left  */
+.comp-c-right{
+    @apply  flex flex-col  
+}
+
+.comp-cr-text{
+    @apply text-sm font-medium mb-4
+}
+.comp-cr-btn{
+    @apply rounded-lg font-semibold mt-8 py-1 px-2 font-inter bg-blue-royal text-white-normal
+}
+.comp-cr-btn:hover{
+    @apply scale-[1.01]
+}
+
+/* premium tags  */
+.comp-premtag{
+    @apply absolute bottom-8 left-10 w-[80px] bg-yellow-600 rounded-full py-1 px-2 text-center text-white-normal text-sm
+}
+.comp-protag{
+    @apply absolute bottom-8 left-10 w-[80px] bg-yellow-600 rounded-full py-1 px-2 text-center text-white-normal text-sm
+}
+
+@media only screen and (max-width: 550px) and (min-width:300px){
+    .companycard{
+        @apply flex-col w-[300px]
+    }
+    .comp-c-right{
+        @apply flex-row items-center w-[80%] justify-between
+    }
+    .comp-cl-infocont{
+        @apply flex-col
+    }
+    .comp-cr-btn{
+        @apply mt-0 px-5
+    }
+    .comp-cr-text{
+        @apply mb-0 hidden
+    }
+    .comp-protag{
+        @apply top-6 right-5 bottom-auto left-auto
+    }
+    .comp-cl-ic-logo{
+        @apply mb-4 
+    }
+}

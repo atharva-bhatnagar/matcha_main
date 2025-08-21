@@ -1,0 +1,59 @@
+.abt-main{
+    @apply flex h-full flex-col items-center font-inter w-full
+}
+/* hero  */
+.abtm-hero-sec{
+    @apply  flex flex-col items-center w-screen min-h-screen justify-start pt-60
+}
+.abtm-hs-infocont{
+    @apply w-[90%] flex flex-col items-start text-white-normal
+}
+.abtm-hs-title{
+    @apply text-7xl mb-20 w-[70%] font-poppins
+}
+.abtm-hs-textcont{
+    @apply  py-6 px-8 mb-16 w-[60%]  bg-gradient-to-br from-white-bggg to-gray-bg20 border-[1px] border-white-bg rounded-2xl
+}
+.abtm-hs-text{
+    @apply text-xl leading-loose font-medium 
+}
+
+.abtm-hs-btn-cont{
+    @apply flex items-center font-inter mt-12 z-20
+}
+.abtm-hs-btn1{
+    @apply text-xl bg-white-bggg rounded-2xl py-3 w-[40%] font-medium mr-8
+}
+.abtm-hs-btn2{
+    @apply text-xl bg-white-normal text-blue-royal rounded-2xl py-3 w-[40%] font-medium
+}
+
+/* team  */
+
+.abtm-team-sec{
+    @apply flex w-full flex-col items-center text-white-normal mt-32
+}
+.abtm-ts-title{
+    @apply font-semibold text-6xl mb-10
+}
+.abtm-ts-teamcont{
+    @apply flex w-[90vw] flex-wrap items-start gap-32 justify-center py-20
+}
+.abtm-ts-tc-card{
+    @apply flex flex-col w-[300px] z-20 text-center 
+}
+.abtm-ts-tc-cardImg{
+    @apply w-full mb-1 
+}
+.abtm-ts-tc-name{
+    @apply text-3xl font-semibold mb-2 cursor-pointer
+}
+.abtm-ts-tc-pos{
+    @apply text-xl font-semibold mb-6
+}
+.abtm-ts-tc-desc{
+    @apply font-medium 
+}
+.abtm-ts-tc-more{
+    @apply text-lg mt-6 font-semibold py-1 px-3 bg-gray-bg20 cursor-pointer
+}

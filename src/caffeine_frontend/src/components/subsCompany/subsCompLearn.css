@@ -1,0 +1,41 @@
+.sclm-main{
+    @apply overflow-y-scroll border-[1px] h-[80vh]  border-blue-royal flex flex-col items-center font-inter bg-white-normal rounded-2xl text-black-normal py-6 px-8 w-[60vw] relative
+}
+.sclm-title{
+    @apply text-3xl font-semibold mb-4 border-b-[2px] pb-2 border-b-black-normal px-2 border-dashed
+}
+.sclm-cross{
+    @apply absolute top-6 right-6 text-3xl font-bold cursor-pointer
+}
+.sclm-hr{
+    @apply w-full bg-blue-royal h-[1px] overflow-y-hidden mb-10
+}
+
+/* item  */
+.sclm-dataCont{
+    @apply w-[80%] flex flex-col items-start mb-10
+}
+.sclm-dc-title{
+    @apply text-2xl font-semibold mb-4 
+}
+.sclm-dc-itemCont{
+    @apply flex flex-col items-start
+}
+.sclm-dc-ic-item{
+    @apply flex items-center
+}
+.sclm-dc-ic-icon1{
+    @apply text-green-500 text-lg mr-2
+}
+.sclm-dc-ic-icon2{
+    @apply text-red-500 text-lg mr-2
+}
+.sclm-dc-ic-text{
+    @apply text-lg
+}
+.sclm-dc-ic-text em{
+    @apply text-lg font-semibold
+}
+.sclm-dc-wrapper{
+    @apply overflow-y-scroll flex flex-col items-start 
+}
